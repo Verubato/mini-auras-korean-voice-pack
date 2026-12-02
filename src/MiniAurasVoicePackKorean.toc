@@ -1,9 +1,9 @@
-## Interface: 120105, 120100, 16001
+## Interface: 120107, 120105, 120100, 16001
 ## Title: MiniAurasVoicePackKorean
 ## Notes: Korean voice packs for the MiniAuras alert announcements.
 ## Category: Mini
 ## Author: Verz
-## Version: 1.0.5
+## Version: 1.0.6
 ## OptionalDeps: MiniAuras
 ## IconTexture: Interface\AddOns\MiniAurasVoicePackKorean\Icon.blp
 ## X-Curse-Project-ID: 1667737
