@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7
+
+Added a sound clip for Faerie Swarm.
+
 ## 1.0.6
 
 Updated for patch 12.1.7.

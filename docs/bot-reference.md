@@ -1,6 +1,6 @@
 # MiniAurasVoicePackKorean - bot reference
 
-Version 1.0.6. Interface versions 120107, 120105, 120100 and 16001. No saved variables, no options UI,
+Version 1.0.7. Interface versions 120107, 120105, 120100 and 16001. No saved variables, no options UI,
 no slash commands.
 
 ## What it does
